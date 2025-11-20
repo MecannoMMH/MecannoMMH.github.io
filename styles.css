@@ -1,0 +1,221 @@
+:root {
+  --mc-primary: #0d6efd;
+  --mc-gray: #6c757d;
+  --mc-muted: #eef2f7;
+}
+
+body {
+  padding-top: 70px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(180deg, rgba(13, 110, 253, .12), transparent), var(--mc-muted);
+  min-height: 50vh;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.hero h1 {
+  line-height: 1.2;
+}
+
+/* Section Title */
+.section-title {
+  font-weight: 700;
+  font-size: 2rem;
+  border-left: 6px solid var(--mc-primary);
+  padding-left: 0.8rem;
+}
+
+/* TABS */
+.nav-tabs {
+  border-bottom: 2px solid #dee2e6;
+}
+
+.nav-link-logo {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link-logo img,
+.nav-link-logo .badge {
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.nav-link-logo:hover img,
+.nav-link-logo:hover .badge {
+  transform: scale(1.1);
+}
+
+.nav-link-logo.active {
+  background: rgba(13, 110, 253, 0.1);
+  border-radius: 12px;
+}
+
+.nav-link-logo.active::after {
+  content: '';
+  position: absolute;
+  bottom: -13px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--mc-primary);
+  border-radius: 2px;
+}
+
+/* Tab Content */
+.tab-content {
+  padding-top: 2rem;
+}
+
+.section-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+/* Product Cards */
+.card-product {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-product:hover {
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.15);
+  transform: translateY(-4px);
+}
+
+.card-product img {
+  object-fit: contain;
+  height: 280px;
+  background: #f8f9fa;
+  padding: 1rem;
+}
+
+.card-product .card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-product .card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #212529;
+  margin-bottom: 0.75rem;
+}
+
+.card-product .card-text {
+  font-size: 0.95rem;
+  color: #6c757d;
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--mc-primary);
+}
+
+.product-base-type {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+/* Forms */
+.form-control,
+.form-select {
+  border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--mc-primary);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+/* Contact Cards */
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.card.bg-light {
+  background: #f8f9fa !important;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 0.75rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    padding-top: 60px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .ps-lg-4 {
+    padding-left: 0 !important;
+    margin-top: 2rem;
+  }
+
+  .card-product img {
+    height: 220px;
+  }
+
+  .nav-tabs {
+    gap: 0.5rem;
+  }
+
+  .nav-link-logo img {
+    height: 35px;
+  }
+}
